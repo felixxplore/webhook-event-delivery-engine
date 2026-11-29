@@ -1,0 +1,7 @@
+# Activate with: mvn spring-boot:run -Dspring-boot.run.profiles=dev
+webhook:
+  # Allows http://localhost receivers (the sample receiver). NEVER enable in production.
+  allow-insecure-urls: true
+  retry:
+    backoff-seconds: [1, 2, 3, 4]   # fast retries for local experiments
+    poll-interval-ms: 500

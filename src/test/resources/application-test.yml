@@ -1,0 +1,7 @@
+webhook:
+  allow-insecure-urls: true          # WireMock runs on http://localhost
+  admin-token: test-admin
+  retry:
+    backoff-seconds: [1, 1, 1, 1]
+    poll-interval-ms: 200
+    lease-seconds: 5
